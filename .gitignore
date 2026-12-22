@@ -1,0 +1,42 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets & local credentials
+.env
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# Restricted clinical data (MIMIC-III / PhysioNet DUA)
+data/
+*.csv
+*.csv.gz
+*.parquet
+NOTEEVENTS*
+
+# Model weights, adapters, and training checkpoints
+biomistral_lora/
+biomistral_ft/
+checkpoints/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.faiss
+*.index
+
+# OS artifacts
+.DS_Store
+Thumbs.db
